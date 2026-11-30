@@ -1,6 +1,6 @@
-# Hi, I'm Jefferson Boateng 
+# Hi, I'm Jeff
 
-3rd year Computer Engineering student at KNUST, Ghana.
+Computer Engineering student at KNUST, Ghana.
 
 Currently learning African NLP with focus on low-resource Ghanaian 
 languages (Twi, Ga, Ewe) and contributing to the Ghana NLP community.
